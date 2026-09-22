@@ -8,11 +8,11 @@
 
 # Yuri Queiroz
 
-**Software Engineer — .NET · TypeScript · React/Next.js.**
+**Software Engineer & Data Analyst — dashboards, CRMs, automation and applied AI, built on full-stack engineering.**
 
 TypeScript · React/Next.js · Node.js · C#/.NET · Python · SQL — based in Brazil, working in PT-BR and EN.
 
-I build software end to end: data model, backend, UI, integrations, tests, deploy. Before writing code full time I spent 8+ years running high-pressure retail operations — conversion, staffing, inventory, daily targets — so I'm at my best turning a messy real-world workflow into a working system, and measuring the result instead of assuming it.
+I turn operations data into decisions: dashboards, CRM and analytics pipelines, automations and AI agents — with the full-stack engineering to sustain them (data model, backend, UI, integrations, tests, deploy). Before writing code full time I spent 8+ years running high-pressure retail operations — conversion, staffing, inventory, daily targets — so I'm at my best turning a messy real-world workflow into a working system, and measuring the result instead of assuming it.
 
 **Currently:** Full-Stack Software Engineer at [PageForce](https://pageforce.com.br) · back-end work under NDA (.NET 8 / EF Core / MySQL) · operating [Entrevista Mapeada](https://entrevistamapeada.com.br) in production · evolving [Escala que Converte](https://escalaqueconverte.com.br)
 
