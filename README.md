@@ -20,7 +20,8 @@ My route into software came through 8+ years running high-pressure retail operat
 
 - **[DSH-Auto-BugBounty](https://github.com/Lob0Garou/DSH-Auto-BugBounty)** — evidence-gated bug-bounty harness: target radar, autonomous hunting, A×B object-lifecycle checks, blind review and submission readiness. 119/119 tests, 3 UI plugins, CI on Windows; its submission gate stops at a human click.
 - **[deep-asset-hunt](https://github.com/Lob0Garou/deep-asset-hunt)** — one-asset persistent assessment loop: sealed packets, blind dual-model review over identical bytes, and a decision engine that fails closed. 13/13 tests; measured 3 cases → 11 reviewer calls → 6 decisions → 0 advances. The invariants are the deliverable; the finding pipeline is unproven.
-- In private preparation, linked when public: `dsh-persistent-mode` (operator verification gates) and `dsh-hyper-browser` (three-tier browser routing).
+- **[dsh-persistent-mode](https://github.com/Lob0Garou/dsh-persistent-mode)** — multi-round execution for DSH with an operator-only verification gate, restart-safe state, read-only specialist teams, and interruptible waits. 15 tests; CI on Node 22/24, Ubuntu and Windows.
+- **[dsh-hyper-browser](https://github.com/Lob0Garou/dsh-hyper-browser)** — three-tier browser routing for DSH: stealth headless CDP, live Chrome through an extension bridge, a fresh visible Chrome window, and isolated incognito contexts. Nine `hb_*` tools; 4 bridge scenarios plus 23 real-Chrome end-to-end checks.
 
 ## Security & bug bounty
 
