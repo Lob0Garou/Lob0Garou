@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="t d">
-  <title id="t">Yuri Queiroz — Software Engineer</title>
+  <title id="t">Yuri Queiroz — Harness Engineering &amp; Applied Security</title>
   <desc id="d">Profile header: name, role, focus areas and main stack.</desc>
   <style>
     text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -11,8 +11,8 @@
   <rect x="1" y="1" width="1198" height="248" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
   <rect x="1" y="1" width="8" height="248" rx="4" fill="#0969da"/>
   <text x="48" y="74" class="name">Yuri Queiroz</text>
-  <text x="48" y="110" class="role">Full-Stack Software Engineer · Data &amp; Automation</text>
-  <text x="48" y="146" class="tag">Dashboards, CRMs, back-ends and AI pipelines that turn messy operations into working systems.</text>
+  <text x="48" y="110" class="role">Harness Engineering · Applied Security</text>
+  <text x="48" y="146" class="tag">Agent runtimes, blind review and evidence gates for security pipelines.</text>
   <rect x="48" y="176" width="112" height="32" rx="16" fill="#ddf4ff"/><text x="104.0" y="197" text-anchor="middle" class="chip">TypeScript</text><rect x="170" y="176" width="154" height="32" rx="16" fill="#ddf4ff"/><text x="247.0" y="197" text-anchor="middle" class="chip">React / Next.js</text><rect x="334" y="176" width="86" height="32" rx="16" fill="#ddf4ff"/><text x="377.0" y="197" text-anchor="middle" class="chip">Node.js</text><rect x="430" y="176" width="120" height="32" rx="16" fill="#ddf4ff"/><text x="490.0" y="197" text-anchor="middle" class="chip">C# / .NET 8</text><rect x="560" y="176" width="78" height="32" rx="16" fill="#ddf4ff"/><text x="599.0" y="197" text-anchor="middle" class="chip">Python</text><rect x="648" y="176" width="53" height="32" rx="16" fill="#ddf4ff"/><text x="674.5" y="197" text-anchor="middle" class="chip">SQL</text><rect x="711" y="176" width="112" height="32" rx="16" fill="#ddf4ff"/><text x="767.0" y="197" text-anchor="middle" class="chip">Applied AI</text>
   <text x="1152" y="74" text-anchor="end" class="tag">Brazil · PT-BR / EN</text>
   <text x="1152" y="100" text-anchor="end" class="tag">yuriqueiroz.com.br</text>
